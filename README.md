@@ -57,7 +57,7 @@ Me muevo con fluidez en entornos que combinan la administración de sistemas con
 Aquí puedes ver un resumen de mi actividad y los lenguajes en los que he estado trabajando en mis repositorios públicos:
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=drodrigueztf&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_title=true" alt="Estadísticas de drodrigueztf" />
+
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=drodrigueztf&layout=compact&theme=tokyonight&hide=html,css,makefile" alt="Lenguajes más usados" />
 </p>
 
